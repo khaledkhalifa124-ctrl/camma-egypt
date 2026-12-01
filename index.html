@@ -89,6 +89,7 @@
   .cx-rule{height:3px;width:44px;background:var(--red);border-radius:2px;margin:0 0 14px}
 
   /* ---------- branches ---------- */
+  .cx-hq-section{padding-bottom:0}
   .cx-branches{display:grid;grid-template-columns:1fr;gap:12px}
   .cx-branch{
     border:1px solid var(--line);
@@ -169,6 +170,7 @@
     .cx-hero h1{font-size:34px}
     .cx-hero p{font-size:16px}
     .cx-branches{grid-template-columns:1fr 1fr}
+    .cx-branches.cx-one{grid-template-columns:1fr}
     .cx-products{grid-template-columns:repeat(3,1fr)}
     .cx-social{grid-template-columns:repeat(4,1fr)}
     .cx-section{padding:44px 0 8px}
@@ -186,17 +188,12 @@
 </header>
 
 <main>
-  <section class="cx-section" id="branches">
+  <section class="cx-section cx-hq-section">
     <div class="cx-wrap">
-      <div class="cx-section-head">
-        <div class="cx-rule"></div>
-        <h2>فروعنا</h2>
-      </div>
-
-      <div class="cx-branches">
+      <div class="cx-branches cx-one">
 
         <article class="cx-branch">
-          <h3 class="cx-branch-name">المقر الرئيسي</h3>
+          <h3 class="cx-branch-name">المقر الرئيسي للشركة</h3>
           <p class="cx-branch-addr">13 شارع خالد بن الوليد، شيراتون المطار، قسم النزهة، القاهرة</p>
           <div class="cx-actions">
             <a class="cx-btn cx-btn-map" href="https://www.google.com/maps?cid=3431397186837972223" target="_blank" rel="noopener">
@@ -209,6 +206,19 @@
             </a>
           </div>
         </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cx-section" id="branches">
+    <div class="cx-wrap">
+      <div class="cx-section-head">
+        <div class="cx-rule"></div>
+        <h2>فروعنا</h2>
+      </div>
+
+      <div class="cx-branches">
 
         <article class="cx-branch">
           <h3 class="cx-branch-name">فرع جسر السويس</h3>
